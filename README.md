@@ -26,9 +26,9 @@ When I'm not coding, you'll find me gaming or playing sports.
 </p>
 
 ## Get in Touch
-- 📧 Email: *(add your email)*
-- 🔗 LinkedIn: *(add your LinkedIn URL)*
-- 🌐 Website: *(add your website)*
+- 📧 Email: *(lomugdanglf.19@gmail.com)*
+- 🔗 LinkedIn: *(https://www.linkedin.com/in/lui-franz-lomugdang-785a85307/)*
+- 🌐 Website: *(https://portfolio-five-rust-80.vercel.app)*
 ---
 
 *Thanks for visiting!*
