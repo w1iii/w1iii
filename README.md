@@ -19,14 +19,6 @@ I'm a full-stack software developer and student passionate about building clean,
 ## Interests
 When I'm not coding, you'll find me gaming or playing sports.
 
-## GitHub Stats
-<p align="center">
-  <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=w1iii&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=w1iii&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
-</p>
-</p>
-
 ## Get in Touch
 - 📧 Email: *(lomugdanglf.19@gmail.com)*
 - 🔗 LinkedIn: *(https://www.linkedin.com/in/lui-franz-lomugdang-785a85307/)*
