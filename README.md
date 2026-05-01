@@ -21,8 +21,10 @@ When I'm not coding, you'll find me gaming or playing sports.
 
 ## GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=w1iii&show_icons=true&theme=default&hide_border=true" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=w1iii&layout=compact&theme=default&hide_border=true" />
+  <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=w1iii&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=w1iii&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+</p>
 </p>
 
 ## Get in Touch
