@@ -7,8 +7,12 @@ I'm a full-stack software developer and student passionate about building clean,
 ## Tech Stack
 - **Frontend:** Next.js, TypeScript, JavaScript
 - **Backend:** FastAPI, Python
-- *...and more to come*
-- 
+- **Language** TypeScript, Python, Javascript
+- **Database** PostgreSQL, MySQL, Supabase
+- **Container** Docker
+- **Cloud deployment** AWS, Vercel
+- **Caching** Redis
+
 ## Current Projects
 - **[The Feynman](https://github.com/wii/the-feynman)** — *(This is designed for students to help them in their studies. Understanding concepts and to explain it easy afterwards)*
 - 
