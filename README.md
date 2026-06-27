@@ -15,7 +15,6 @@ I'm a full-stack software developer and student passionate about building clean,
 
 ## Current Projects
 - **[The Feynman](https://github.com/wii/the-feynman)** — *(This is designed for students to help them in their studies. Understanding concepts and to explain it easy afterwards)*
-- 
 ## Interests
 When I'm not coding, you'll find me gaming or playing sports.
 
