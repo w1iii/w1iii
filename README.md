@@ -9,7 +9,8 @@
 I build software that benefits people. Started with full-stack web apps, now diving deep into AI engineering. My goal: create a startup at the intersection of **Medical + AI**.
 
 Currently learning:
-- AI Associate Engineer for Developers course
+- AI Associate Engineer for Developers
+- Backend deep dive
 - System Design
 - AWS (coming next)
 
